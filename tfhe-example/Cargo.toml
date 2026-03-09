@@ -1,0 +1,8 @@
+[package]
+name = "tfhe-example"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tfhe = { version = "~1.5.3", features = ["integer"] }
+bincode = "1.3"
